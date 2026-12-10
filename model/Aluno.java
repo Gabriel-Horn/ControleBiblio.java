@@ -53,7 +53,7 @@ public class Aluno {
         return this.matricula;
     }
         
-    public void setMatricula(String Matricula) {
+    public void setMatricula(String matricula) {
         this.matricula = matricula;
     }
 

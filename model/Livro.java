@@ -24,5 +24,39 @@ public class Livro {
 
     }
 
+    //getters e setters
+        
+    public String getTitulo() {
+        return this.titulo;
+    }
+        
+    public void setTitulo(String titulo) {
+        this.titulo = titulo;
+    }
+        
+    public String getEditora() {
+        return this.editora;
+    }
+        
+    public void setEditora(String editora) {
+        this.editora = editora;
+    }
+        
+    public String getAutor() {
+        return this.autor;
+    }
+        
+    public void setAutor(String autor) {
+        this.autor = autor;
+    }
+
+    public String getId() {
+        return this.id;
+    }
+        
+    public void setId(String id) {
+        this.id = id;
+    }
+
 
 };
