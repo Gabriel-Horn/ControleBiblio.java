@@ -19,5 +19,10 @@ public class Livro {
 
     }
 
+    //Contrutor sem parametros
+    public Livro() {
+
+    }
+
 
 };
