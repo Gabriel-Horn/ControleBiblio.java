@@ -17,6 +17,11 @@ public class Aluno {
         this.matricula = matricula;
 
     }
+
+
+     public Aluno() {
+
+    }
 }
 
 
