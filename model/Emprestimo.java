@@ -22,6 +22,31 @@ public class Emprestimo {
      public Emprestimo() {
 
     }
-       
+    
+    //getters e setters
+        
+    public String getNomeal() {
+        return this.nomeal;
+    }
+        
+    public void setNomeal(String nomeal) {
+        this.nomeal = nomeal;
+    }
 
+    public String getNomeli() {
+        return this.nomeli;
+    }
+        
+    public void setNomeli(String nomeli) {
+        this.nomeal = nomeli;
+    }
+       
+    public String getData() {
+        return this.data;
+    }
+        
+    public void setData(String data) {
+        this.data = data;
+    }
+       
 };
