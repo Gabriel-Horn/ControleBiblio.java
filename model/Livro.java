@@ -8,4 +8,16 @@ public class Livro {
     private String autor;
     private String id;
 
+    //Contrutor com parametros
+        
+    public Livro(String titulo, String editora, String autor, String id) {
+            
+        this.titulo = titulo;
+        this.editora = editora;
+        this.autor = autor;
+        this.id = id;
+
+    }
+
+
 };
