@@ -18,10 +18,47 @@ public class Aluno {
 
     }
 
-
+    //Contrutor sem parametros
      public Aluno() {
 
     }
+
+     //getters e setters
+        
+    public String getNome() {
+        return this.nome;
+    }
+        
+    public void setNome(String nome) {
+        this.nome = nome;
+    }
+        
+    public String getTurma() {
+        return this.turma;
+    }
+        
+    public void setTurma(String turma) {
+        this.turma = turma;
+    }
+        
+    public String getNumero() {
+        return this.numero;
+    }
+        
+    public void setNumero(String numero) {
+        this.numero = numero;
+    }
+
+    public String getMatricula() {
+        return this.matricula;
+    }
+        
+    public void setMatricula(String Matricula) {
+        this.matricula = matricula;
+    }
+
+         
+         
 }
 
 
