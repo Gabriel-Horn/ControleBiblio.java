@@ -23,7 +23,7 @@ public class Aluno {
 
     }
 
-     //getters e setters
+    //getters e setters
         
     public String getNome() {
         return this.nome;
