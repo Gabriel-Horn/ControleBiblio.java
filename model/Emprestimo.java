@@ -11,11 +11,17 @@ public class Emprestimo {
 
     //Contrutor com parametros
         
-   public (String nomeal, String nomeli, String data) {
+   public Emprestimo(String nomeal, String nomeli, String data) {
             
         this.nomeal = nomeal;
         this.nomeli = nomeli;
         this.data = data;
+    }
+
+    //Contrutor sem parametros
+     public Emprestimo() {
+
+    }
        
 
 };
