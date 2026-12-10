@@ -7,6 +7,18 @@ public class Aluno {
     private String numero;
     private String matricula;
 
+    //Contrutor com parametros
+        
+    public Aluno(String nome, String turma, String numero, String matricula) {
+            
+        this.nome = nome;
+        this.turma = turma;
+        this.numero = numero;
+        this.matricula = matricula;
 
+    }
 }
+
+
+
 
