@@ -9,14 +9,22 @@ public class ControleBiblio {
 
         Scanner scanner = new Scanner(System.in);
 
+        //Aluno
         String nome = "";
         String turma = "";
         String numero = "";
         String matricula = "";
-       
 
         Aluno aluno = new Aluno(nome, turma, numero, matricula);
 
+        Livro livro_1 = new Livro("A pirâmide vermelha", "Intrínseca", "Rick Riordan", "1");
+
+        Livro livro_2 = new Livro("O pequeno príncipe", "Agir", "Antoine de Saint-Exupéry", "2");
+
+        Livro livro_3 = new Livro("A metamorfose", "Antofágica", "Franz Kafka", "3");
+
+        Livro livro_4 = new Livro("O rei amarelo", "Darkside", "Robert William Chambers", "4");
+      
         int opcao = 0;
     
         while (opcao != 6) {
@@ -56,6 +64,9 @@ public class ControleBiblio {
                 break;
 
             }
+
+             
+                
 
          }
 
