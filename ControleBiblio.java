@@ -26,12 +26,12 @@ public class ControleBiblio {
         
         Aluno aluno = new Aluno(nome, turma, numero, matricula);
 
-        System.out.println("nome" + Aluno.getNome());
-        System.out.println("turma" + Aluno.getTurma());
-        System.out.println("numero" + Aluno.getNumero());
-        System.out.println("matricula" + Aluno.getMatricula());
+        System.out.println("nome: " + aluno.getNome());
+        System.out.println("turma: " + aluno.getTurma());
+        System.out.println("numero: " + aluno.getNumero());
+        System.out.println("matricula: " + aluno.getMatricula());
 
-        scanner.close();
+        
 
     }
 }
