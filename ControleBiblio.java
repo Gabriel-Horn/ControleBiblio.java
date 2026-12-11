@@ -17,6 +17,8 @@ public class ControleBiblio {
 
         Aluno aluno = new Aluno(nome, turma, numero, matricula);
 
+
+        //Livros
         Livro livro_1 = new Livro("A pirâmide vermelha", "Intrínseca", "Rick Riordan", "1");
 
         Livro livro_2 = new Livro("O pequeno príncipe", "Agir", "Antoine de Saint-Exupéry", "2");
@@ -29,8 +31,11 @@ public class ControleBiblio {
     
         while (opcao != 6) {
             // Limpa a tela e posiciona o cursor no topo antes de mostrar o menu
+            
+            
             System.out.print("\033[H\033[2J");
-            System.out.flush();
+            System.out.print("Entrou no while");            
+            //System.out.flush();
             System.out.println("=== MENU ===");
             System.out.println("1 - Cadastre-se");
             System.out.println("2 - Emprestrar livro");
@@ -60,9 +65,23 @@ public class ControleBiblio {
                     System.out.println("turma: " + aluno.getTurma());
                     System.out.println("numero: " + aluno.getNumero());
                     System.out.println("matricula: " + aluno.getMatricula());
-
+            
+                  
                 break;
 
+                
+
+            case 2:
+                 System.out.println("=== LIVROS ===");
+                 System.out.println(livro_1.getTitulo());
+                 System.out.println(livro_1.getEditora());
+                 System.out.println(livro_1.getAutor());
+                 System.out.println(livro_1.getId());
+                 System.out.println("Tecle Enter para voltar ao menu");
+                 scanner.nextLine();
+
+
+            break; 
             }
 
              
@@ -70,7 +89,7 @@ public class ControleBiblio {
 
          }
 
-        
+        scanner.close();
 
     }
 }
